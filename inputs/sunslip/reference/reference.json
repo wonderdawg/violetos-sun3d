@@ -1,0 +1,104 @@
+{
+ "game": "sunslip",
+ "repo": {
+  "path": "shared-native/",
+  "commit": "82e76ea092c9324cebacf946555839c8533b20cc"
+ },
+ "files": [
+  {
+   "path": "reference-source/Sunslip.html",
+   "sha256": "e7126660067344f1c86694d801de8b197a35ab1d6135d66a09ca53301b019e4f",
+   "role": "THE REFERENCE: unchanged browser game"
+  },
+  {
+   "path": "reference-source/engine.c",
+   "sha256": "9def99677b237922def0ef02c574c970139beba15f0f5d2a8da4aebca9174ebe",
+   "role": "constants, terrain, canyon profile, obstacle placement"
+  },
+  {
+   "path": "reference-source/maths.h",
+   "sha256": "57442774cce31276844c56c127a91ef67c7cb1a023955b27bd66112e7f2c9f84",
+   "role": "maths, RNG, colour blending"
+  },
+  {
+   "path": "reference-source/race.h",
+   "sha256": "f263cfa4c43a8094601088a6fb3096db654d41f67d42993364d7ebfb9a6c57d1",
+   "role": "simulation"
+  },
+  {
+   "path": "reference-source/raster.h",
+   "sha256": "ba983a82afbb3245af9f561663f6bab2179a2c8539678fc2756d09e64ff9d199",
+   "role": "camera, projection, triangles, ink lines"
+  },
+  {
+   "path": "reference-source/planet.h",
+   "sha256": "c996e5bff990dffe9652e01d56bd25ee933f44d72fbacc8b8220fcbd102dfe61",
+   "role": "sky, moon, clouds, ground, cliffs, arches, mesas"
+  },
+  {
+   "path": "reference-source/flora.h",
+   "sha256": "b5b5dae0a3e03b8f5052ebafd8167f8757b260a7fe92fd53599357cab05aff25",
+   "role": "plants, crystals, boulder"
+  },
+  {
+   "path": "reference-source/hangar.h",
+   "sha256": "d7679aa59f299b27a216f53562e63a5b46843f9c2a3adad471764350ecc43cbc",
+   "role": "ships, pilots, loose stones"
+  },
+  {
+   "path": "reference-source/vapor.h",
+   "sha256": "420d597c6a7af7a28376a0b07c9e4b955d28613f923d857f9890019032d78690",
+   "role": "exhaust, shadows, speed lines, wreckage"
+  },
+  {
+   "path": "reference-source/type.h",
+   "sha256": "ec7af4a3be7c8045f73dcc60cad86050ab86c7c4d6ca3cd07b54799b057d05bf",
+   "role": "lettering (the font) and all screens"
+  },
+  {
+   "path": "reference-source/pilot.h",
+   "sha256": "08404379c91b1b4c3e4f632b42171af5eb68cfee98c802baae873891623abd2c",
+   "role": "input, modes, exported entry points"
+  },
+  {
+   "path": "reference-source/sound.h",
+   "sha256": "b25a9cf6709010bae64296c92511f4d4b99103811d9f70cad0c5fa94ec336f7a",
+   "role": "synthesised audio"
+  },
+  {
+   "path": "reference-source/shell.html",
+   "sha256": "4229021667c0059465fd4aa3aa4ae68d7f395eecb24a822742fc6a3d9fc4dd08",
+   "role": "browser page: canvas size, input, frame loop"
+  }
+ ],
+ "embeddedWasm": {
+  "sha256": "4c25f5028b0efc4b5f8328da45b714b3875ebc6306930ac6bf9d4bfc231de732",
+  "note": "Rebuilt from sunslip/engine.c with the Violet Agent clang 19.0.1 toolchain; byte-identical to the module inside Sunslip.html"
+ },
+ "art": "none: everything is drawn by code",
+ "fonts": "none: stroke letters in type.h lines 3-15",
+ "audio": "none: synthesised in sound.h",
+ "inputs": {
+  "long.json": "fc1234abda9c9044ddb5402c6cc17d05f69f3c4b95e284de7f10c463e71187c9",
+  "short.json": "ae2426cdbf669cb5b9d8805a31af3480b9ab492ab45fed44256b48fc0d3dc0ae"
+ },
+ "runs": {
+  "short-1": "05b4b07a2762fdf77e0d349bf9e855a5d9bb41d9b2bdffd8c1d9280f03db0fad",
+  "short-2": "05b4b07a2762fdf77e0d349bf9e855a5d9bb41d9b2bdffd8c1d9280f03db0fad",
+  "long-1": "01bab6ddf98b28858efd1a46417f2d90c204ba6f47e271cf980c458ccd2c3543",
+  "long-2": "01bab6ddf98b28858efd1a46417f2d90c204ba6f47e271cf980c458ccd2c3543"
+ },
+ "sound": {
+  "short.wav": "6c82ace414a1e6879c611b20c2cd9699a61403c7b21d7a6b4833f95b2ba34770",
+  "long.wav": "d721e0dca1b10a3b92649a8e6783ad46662f317d6d585f1cf3bd50fee4240703"
+ },
+ "otherVersions": {
+  "leander-e712.html": "e7126660067344f1c86694d801de8b197a35ab1d6135d66a09ca53301b019e4f",
+  "sunslip-430f8f51d4.html": "430f8f51d48a2b595c1fe30962d84bba11b12f79bc44bd06355dcf4f59b03422",
+  "sunslip-50ee1613c1.html": "50ee1613c1e178a3bf7e50ad2637eff7ce166e292189fb9850ef113bb6810d43",
+  "sunslip-8d57a48832.html": "8d57a48832bc0195f6f3416cbda4a8b636c300440cb3948df62904431ba44792",
+  "sunslip-c9186cc34d30.html": "c9186cc34d3047b169682256749604e3cb7678776a4d24e8e0b4f339d34f805c",
+  "sunslip-ef0c1cf360.html": "ef0c1cf360c8f20c72c15349c7abc9ff1a20421198f20053ffb24a095ceb9b16",
+  "sunslip-wide.html": "5529793a2cbc9f347c97cd824c2b6e756453fd1b57604d4e61e497514e0bb4a3"
+ }
+}

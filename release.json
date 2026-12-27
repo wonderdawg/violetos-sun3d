@@ -1,0 +1,21 @@
+{
+  "game": "sunslip",
+  "package": "sun3d",
+  "title": "Sunslip 3D",
+  "repository": "wonderdawg/violetos-sun3d",
+  "tag": "v1.0.0",
+  "status": "phone-release",
+  "original_package": "sunslip",
+  "source_revision": "544bd8f33eadb3fa1442bc6d125c3098131b62c1",
+  "gpu_program_sha256": "f8d4575d53dfa5c272d963bc79e8b414ef3197ada4cf1b10915701d5811535f8",
+  "phone_requires": "VioletOS 22 compatible GPU runtime and public games trust key",
+  "mac_eligible": false,
+  "content_rights": "Published with permission. The tools license does not cover the original game content.",
+  "artifact": {
+    "name": "sun3d-aarch64.vbdl",
+    "bytes": 655360,
+    "sha256": "5cfa1be5c53dc0799f5fd6caa6b4720b76a4861620256615bb27acbbb5eacf5d",
+    "executable_sha256": "8cdc15c6c77af04dc17f5330903e6c184b25984013a00de3f20d247da2776500",
+    "verified": "source recording, second capture, public GPU signature, decoder, AArch64 loader"
+  }
+}

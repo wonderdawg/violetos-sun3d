@@ -1,0 +1,79 @@
+{
+  "name": "Sunslip 3D",
+  "id": "sun3d",
+  "prepare": "prepare.py",
+  "full_screen": true,
+  "sources": [
+    "regions.c"
+  ],
+  "passes": [
+    "passes.c"
+  ],
+  "shaders": [
+    "columns.comp",
+    "ground.vert",
+    "ground.frag",
+    "solid.vert",
+    "solid.frag",
+    "cloud.vert",
+    "cloud.frag",
+    "puff.vert",
+    "fire.frag",
+    "ball.frag",
+    "plume.vert",
+    "plume.frag",
+    "sky.vert",
+    "sky.frag",
+    "moon.frag",
+    "ink.vert",
+    "ink.frag",
+    "sheet.vert",
+    "sheet.frag"
+  ],
+  "includes": [
+    "gen:scene"
+  ],
+  "game": [
+    "sim.c"
+  ],
+  "host": [
+    "test.c"
+  ],
+  "phone": [
+    "app.c"
+  ],
+  "assets": [
+    "../game-kit/LICENSE-musl.txt"
+  ],
+  "caps": [
+    "caps: audio-out"
+  ],
+  "vendor": [
+    {
+      "files": [
+        "gen:sun_*.c"
+      ],
+      "flags": [
+        "-w",
+        "-ffp-contract=off",
+        "-fno-strict-aliasing",
+        "-ffunction-sections"
+      ]
+    },
+    {
+      "files": [
+        "scene.c"
+      ],
+      "flags": [
+        "-O3",
+        "-ffast-math",
+        "-ffp-contract=off",
+        "-fno-math-errno",
+        "-fno-strict-aliasing",
+        "-fwrapv",
+        "-Wno-unused-function",
+        "-Wno-unused-variable"
+      ]
+    }
+  ]
+}
